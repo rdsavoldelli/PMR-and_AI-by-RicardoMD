@@ -29,7 +29,7 @@ For a clinical–technological overview on how AI, digital biomarkers and innova
 ## 📌 Contact
 
 📧 rdsavoldelli@outlook.com
-🔗 [LinkedIn](([https://www.linkedin.com/in/ricardo-diaz-savoldelli/])  
+🔗 [LinkedIn](https://www.linkedin.com/in/ricardo-diaz-savoldelli/)  
 
 
 ---
